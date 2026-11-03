@@ -9,7 +9,7 @@ TextureImporter:
   serializedVersion: 13
   mipmaps:
     mipMapMode: 0
-    enableMipMap: 0
+    enableMipMap: 1
     sRGBTexture: 1
     linearTexture: 0
     fadeOut: 0
@@ -24,7 +24,7 @@ TextureImporter:
     heightScale: 0.25
     normalMapFilter: 0
     flipGreenChannel: 0
-  isReadable: 0
+  isReadable: 1
   streamingMipmaps: 0
   streamingMipmapsPriority: 0
   vTOnly: 0
@@ -37,7 +37,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 1
+    filterMode: 0
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -51,15 +51,15 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 248
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
-  alphaIsTransparency: 1
+  alphaIsTransparency: 0
   spriteTessellationMethod: 0
   spriteTessellationDetail: -1
   spriteGeometrySubdivision: -1
-  textureType: 8
+  textureType: 0
   textureShape: 1
   singleChannelComponent: 0
   flipbookRows: 1
@@ -74,10 +74,10 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 4096
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -118,12 +118,12 @@ TextureImporter:
       name: bakery_interior_tileset_topdown_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 2240
-        height: 1120
+        x: 19
+        y: 844
+        width: 244
+        height: 244
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -136,11 +136,693 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: bakery_interior_tileset_topdown_1
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 840
+        width: 248
+        height: 248
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e44430c2a8f334ae682b0e3992b87010
+      internalID: 1962258795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bakery_interior_tileset_topdown_2
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 840
+        width: 248
+        height: 248
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 25fcb7da3dd7b4595b76060add0798a2
+      internalID: 1164654989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bakery_interior_tileset_topdown_3
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 840
+        width: 248
+        height: 248
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa6a63b21f3f84ce98e80dd353952e70
+      internalID: 2006492978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bakery_interior_tileset_topdown_4
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 840
+        width: 248
+        height: 248
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cabc9026a98104bf2b3dffa66f352ea9
+      internalID: 951353690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bakery_interior_tileset_topdown_5
+      rect:
+        serializedVersion: 2
+        x: 1419
+        y: 840
+        width: 248
+        height: 248
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4bca0d01e0af344b884183e70b52f131
+      internalID: -1351629806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bakery_interior_tileset_topdown_6
+      rect:
+        serializedVersion: 2
+        x: 1694
+        y: 840
+        width: 248
+        height: 248
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8fc7f8b2665b447d2b5ce6925a688680
+      internalID: 663451617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bakery_interior_tileset_topdown_7
+      rect:
+        serializedVersion: 2
+        x: 1965
+        y: 840
+        width: 248
+        height: 248
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35eece4cb15de4f4fbe0c19a983c08ff
+      internalID: 1235399726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bakery_interior_tileset_topdown_8
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 574
+        width: 248
+        height: 248
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91884a8bd453045d59fe86761ed5dd24
+      internalID: -1111016904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bakery_interior_tileset_topdown_9
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 574
+        width: 248
+        height: 248
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e2701f630dba484b9b4df16c85231a0
+      internalID: -1634329563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bakery_interior_tileset_topdown_10
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 569
+        width: 248
+        height: 248
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 610ceb6db40f8433290f6264f5d31b66
+      internalID: 1428282808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bakery_interior_tileset_topdown_11
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 569
+        width: 248
+        height: 248
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0498212a422e34cb2b8b40f73e443a38
+      internalID: 784168589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bakery_interior_tileset_topdown_12
+      rect:
+        serializedVersion: 2
+        x: 1129
+        y: 569
+        width: 248
+        height: 248
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7d4d262d45e64a668ae2f7001f6f4be
+      internalID: 1175579312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bakery_interior_tileset_topdown_13
+      rect:
+        serializedVersion: 2
+        x: 1419
+        y: 569
+        width: 248
+        height: 248
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90de6ca8412a247579b05c371a6e1f51
+      internalID: -1608504685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bakery_interior_tileset_topdown_14
+      rect:
+        serializedVersion: 2
+        x: 1694
+        y: 574
+        width: 248
+        height: 248
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c12413f3c64348a1b7421a7735b92a1
+      internalID: 1440002383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bakery_interior_tileset_topdown_15
+      rect:
+        serializedVersion: 2
+        x: 1965
+        y: 569
+        width: 248
+        height: 248
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5877d77412ba34417a1cf3154e7ade47
+      internalID: 1286743807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bakery_interior_tileset_topdown_16
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 299
+        width: 248
+        height: 248
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 918a351fe853d42a1b4f594947b38679
+      internalID: -65716334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bakery_interior_tileset_topdown_17
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 294
+        width: 248
+        height: 248
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e28194515fc246ceb3e2a9e07a909ee
+      internalID: -2002697274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bakery_interior_tileset_topdown_18
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 290
+        width: 248
+        height: 248
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f43bd71817ba408399688ae774fc485
+      internalID: 981537188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bakery_interior_tileset_topdown_19
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 294
+        width: 248
+        height: 248
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73a9381d1218c4bcd9331817ebf7b03c
+      internalID: -1462843443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bakery_interior_tileset_topdown_20
+      rect:
+        serializedVersion: 2
+        x: 1134
+        y: 299
+        width: 248
+        height: 248
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84d2a3b1af34c4e32ae1e904e094e6d8
+      internalID: -324715546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bakery_interior_tileset_topdown_21
+      rect:
+        serializedVersion: 2
+        x: 1414
+        y: 299
+        width: 248
+        height: 248
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f498cbc1ee9464befbb78df7754ffbba
+      internalID: -737189271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bakery_interior_tileset_topdown_22
+      rect:
+        serializedVersion: 2
+        x: 1689
+        y: 294
+        width: 248
+        height: 248
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc6d78861424642c2a47c3e9cb0db802
+      internalID: 670485923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bakery_interior_tileset_topdown_23
+      rect:
+        serializedVersion: 2
+        x: 1969
+        y: 294
+        width: 248
+        height: 248
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c689a27cf31d34947b0e5b7bd262e666
+      internalID: -1516473539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bakery_interior_tileset_topdown_24
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 23
+        width: 248
+        height: 248
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c10b3b08a81644988de81e84f7487b8
+      internalID: 463844252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bakery_interior_tileset_topdown_25
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 28
+        width: 248
+        height: 248
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da8aa0743f5b04b6f8ce9cb406d8d3a0
+      internalID: -1217087431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bakery_interior_tileset_topdown_26
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 37
+        width: 248
+        height: 248
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 705e9d493360b4844bd3782fb7d95ea0
+      internalID: -2106821577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bakery_interior_tileset_topdown_27
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 33
+        width: 248
+        height: 248
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0fe266dbab14443d4b2781ae0e0e2722
+      internalID: -2027674146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bakery_interior_tileset_topdown_28
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 28
+        width: 248
+        height: 248
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9b005fb64d5845509c10a7192bad169
+      internalID: -1834922195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bakery_interior_tileset_topdown_29
+      rect:
+        serializedVersion: 2
+        x: 1414
+        y: 28
+        width: 248
+        height: 248
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d60c86d9bc1a143adad467a5f5ffd2c4
+      internalID: -321748268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bakery_interior_tileset_topdown_30
+      rect:
+        serializedVersion: 2
+        x: 1689
+        y: 19
+        width: 248
+        height: 248
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1218b50cb2344cc08b62c92f7e8840f
+      internalID: 1384260216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bakery_interior_tileset_topdown_31
+      rect:
+        serializedVersion: 2
+        x: 1965
+        y: 14
+        width: 248
+        height: 248
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 263e19eb3004b4252879ee16cb0e9354
+      internalID: 188790087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: a3e6160fed8a34f25a129412d624cb8d
     internalID: 0
     vertices: []
     indices: 
@@ -148,9 +830,42 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":8.0,"y":4.0},"gridSpriteSize":{"x":280.0,"y":280.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       bakery_interior_tileset_topdown_0: 2430046703527330531
+      bakery_interior_tileset_topdown_1: 1962258795
+      bakery_interior_tileset_topdown_10: 1428282808
+      bakery_interior_tileset_topdown_11: 784168589
+      bakery_interior_tileset_topdown_12: 1175579312
+      bakery_interior_tileset_topdown_13: -1608504685
+      bakery_interior_tileset_topdown_14: 1440002383
+      bakery_interior_tileset_topdown_15: 1286743807
+      bakery_interior_tileset_topdown_16: -65716334
+      bakery_interior_tileset_topdown_17: -2002697274
+      bakery_interior_tileset_topdown_18: 981537188
+      bakery_interior_tileset_topdown_19: -1462843443
+      bakery_interior_tileset_topdown_2: 1164654989
+      bakery_interior_tileset_topdown_20: -324715546
+      bakery_interior_tileset_topdown_21: -737189271
+      bakery_interior_tileset_topdown_22: 670485923
+      bakery_interior_tileset_topdown_23: -1516473539
+      bakery_interior_tileset_topdown_24: 463844252
+      bakery_interior_tileset_topdown_25: -1217087431
+      bakery_interior_tileset_topdown_26: -2106821577
+      bakery_interior_tileset_topdown_27: -2027674146
+      bakery_interior_tileset_topdown_28: -1834922195
+      bakery_interior_tileset_topdown_29: -321748268
+      bakery_interior_tileset_topdown_3: 2006492978
+      bakery_interior_tileset_topdown_30: 1384260216
+      bakery_interior_tileset_topdown_31: 188790087
+      bakery_interior_tileset_topdown_4: 951353690
+      bakery_interior_tileset_topdown_5: -1351629806
+      bakery_interior_tileset_topdown_6: 663451617
+      bakery_interior_tileset_topdown_7: 1235399726
+      bakery_interior_tileset_topdown_8: -1111016904
+      bakery_interior_tileset_topdown_9: -1634329563
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

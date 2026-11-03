@@ -1,0 +1,1328 @@
+fileFormatVersion: 2
+guid: 5ce73c31fb24c477e87d92eab9f8e99a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8952114138058362400
+    second: IngredientSheet_0
+  - first:
+      213: 6698745946965258290
+    second: IngredientSheet_1
+  - first:
+      213: -2190681652675536361
+    second: IngredientSheet_2
+  - first:
+      213: -3322130960179154306
+    second: IngredientSheet_3
+  - first:
+      213: 7907216414537787519
+    second: IngredientSheet_4
+  - first:
+      213: 516556784301138074
+    second: IngredientSheet_5
+  - first:
+      213: 5523786476830663351
+    second: IngredientSheet_6
+  - first:
+      213: 3891460287681487675
+    second: IngredientSheet_7
+  - first:
+      213: -1678899024888183536
+    second: IngredientSheet_8
+  - first:
+      213: 5165938647406063891
+    second: IngredientSheet_9
+  - first:
+      213: -7793291686931580256
+    second: IngredientSheet_10
+  - first:
+      213: 5882535923440123868
+    second: IngredientSheet_11
+  - first:
+      213: 8797019243001093181
+    second: IngredientSheet_12
+  - first:
+      213: -4440360260728498440
+    second: IngredientSheet_13
+  - first:
+      213: 3018058938525993092
+    second: IngredientSheet_14
+  - first:
+      213: -2887800830360044153
+    second: IngredientSheet_15
+  - first:
+      213: -6177317561595119037
+    second: IngredientSheet_16
+  - first:
+      213: 9152318548191744693
+    second: IngredientSheet_17
+  - first:
+      213: 4395804895819281229
+    second: IngredientSheet_18
+  - first:
+      213: 316571966714875671
+    second: IngredientSheet_19
+  - first:
+      213: -6653302014845099747
+    second: IngredientSheet_20
+  - first:
+      213: 1389367070882564573
+    second: IngredientSheet_21
+  - first:
+      213: 492206428459066767
+    second: IngredientSheet_22
+  - first:
+      213: 3431647525625727498
+    second: IngredientSheet_23
+  - first:
+      213: 6708544046013706494
+    second: IngredientSheet_24
+  - first:
+      213: 6978969234654578614
+    second: IngredientSheet_25
+  - first:
+      213: -3760853159707370977
+    second: IngredientSheet_26
+  - first:
+      213: -6636744349199874428
+    second: IngredientSheet_27
+  - first:
+      213: 832733687106168640
+    second: IngredientSheet_28
+  - first:
+      213: -8934976171490811921
+    second: IngredientSheet_29
+  - first:
+      213: 6624534887009497100
+    second: IngredientSheet_30
+  - first:
+      213: 7403326949851020616
+    second: IngredientSheet_31
+  - first:
+      213: -5313004835702995307
+    second: IngredientSheet_32
+  - first:
+      213: -2601725874684525471
+    second: IngredientSheet_33
+  - first:
+      213: -8971057888281343833
+    second: IngredientSheet_34
+  - first:
+      213: 4666232788667954077
+    second: IngredientSheet_35
+  - first:
+      213: -4696085967294776293
+    second: IngredientSheet_36
+  - first:
+      213: 7244789068723607567
+    second: IngredientSheet_37
+  - first:
+      213: -7077529953147021954
+    second: IngredientSheet_38
+  - first:
+      213: 7352934338075486268
+    second: IngredientSheet_39
+  - first:
+      213: 8491674693107036463
+    second: IngredientSheet_40
+  - first:
+      213: -4749387885336764842
+    second: IngredientSheet_41
+  - first:
+      213: 5750695273696011879
+    second: IngredientSheet_42
+  - first:
+      213: -8250131290490214942
+    second: IngredientSheet_43
+  - first:
+      213: -2057135735100360487
+    second: IngredientSheet_44
+  - first:
+      213: 8836793283061200430
+    second: IngredientSheet_45
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: IngredientSheet_0
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 1092
+        width: 74
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02e88b3d06c4c3c70800000000000000
+      internalID: 8952114138058362400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IngredientSheet_1
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 1189
+        width: 63
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 230b37182f9b6fc50800000000000000
+      internalID: 6698745946965258290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IngredientSheet_2
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 1151
+        width: 71
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71a1f44c4a22991e0800000000000000
+      internalID: -2190681652675536361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IngredientSheet_3
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 1062
+        width: 122
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e72b13d3e7b65e1d0800000000000000
+      internalID: -3322130960179154306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IngredientSheet_4
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 1074
+        width: 265
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f78a9ae4f631cbd60800000000000000
+      internalID: 7907216414537787519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IngredientSheet_5
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 1056
+        width: 176
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a90669298ad2b2700800000000000000
+      internalID: 516556784301138074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IngredientSheet_6
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 1092
+        width: 20
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b2299ec88e68ac40800000000000000
+      internalID: 5523786476830663351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IngredientSheet_7
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 1103
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b336bc8838e310630800000000000000
+      internalID: 3891460287681487675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IngredientSheet_8
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 1088
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0154ac76b3a53b8e0800000000000000
+      internalID: -1678899024888183536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IngredientSheet_9
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 1044
+        width: 105
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 311b91a54d911b740800000000000000
+      internalID: 5165938647406063891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IngredientSheet_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 630
+        width: 387
+        height: 425
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0aa3079508aa8d390800000000000000
+      internalID: -7793291686931580256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IngredientSheet_11
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 552
+        width: 421
+        height: 525
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdf7f1f5147f2a150800000000000000
+      internalID: 5882535923440123868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IngredientSheet_12
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 1034
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3c1b55946a451a70800000000000000
+      internalID: 8797019243001093181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IngredientSheet_13
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 556
+        width: 423
+        height: 494
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f654807edba062c0800000000000000
+      internalID: -4440360260728498440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IngredientSheet_14
+      rect:
+        serializedVersion: 2
+        x: 1021
+        y: 1036
+        width: 9
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 488c80e3d9c42e920800000000000000
+      internalID: 3018058938525993092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IngredientSheet_15
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 634
+        width: 55
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78dbf4ce1787ce7d0800000000000000
+      internalID: -2887800830360044153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IngredientSheet_16
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 681
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34a37541862c54aa0800000000000000
+      internalID: -6177317561595119037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IngredientSheet_17
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 666
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b210308a31930f70800000000000000
+      internalID: 9152318548191744693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IngredientSheet_18
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 613
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d433b354349010d30800000000000000
+      internalID: 4395804895819281229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IngredientSheet_19
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 626
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71f03e5c680b46400800000000000000
+      internalID: 316571966714875671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IngredientSheet_20
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 596
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1164c57119baa3a0800000000000000
+      internalID: -6653302014845099747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IngredientSheet_21
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 611
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd984926df5084310800000000000000
+      internalID: 1389367070882564573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IngredientSheet_22
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 0
+        width: 401
+        height: 582
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f85677c832ba4d600800000000000000
+      internalID: 492206428459066767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IngredientSheet_23
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 23
+        width: 437
+        height: 530
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0a054f2e39af9f20800000000000000
+      internalID: 3431647525625727498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IngredientSheet_24
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 15
+        width: 397
+        height: 542
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef075b63449891d50800000000000000
+      internalID: 6708544046013706494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IngredientSheet_25
+      rect:
+        serializedVersion: 2
+        x: 1137
+        y: 546
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b747f1fa874ad060800000000000000
+      internalID: 6978969234654578614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IngredientSheet_26
+      rect:
+        serializedVersion: 2
+        x: 1146
+        y: 550
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1a9c332af3cecbc0800000000000000
+      internalID: -3760853159707370977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IngredientSheet_27
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 489
+        width: 27
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4864cd86d2c85e3a0800000000000000
+      internalID: -6636744349199874428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IngredientSheet_28
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 156
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 047e67c50e67e8b00800000000000000
+      internalID: 832733687106168640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IngredientSheet_29
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 168
+        width: 44
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fefd5b5f286900480800000000000000
+      internalID: -8934976171490811921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IngredientSheet_30
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 162
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c003266a1631feb50800000000000000
+      internalID: 6624534887009497100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IngredientSheet_31
+      rect:
+        serializedVersion: 2
+        x: 752
+        y: 160
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84d32f9e2a6edb660800000000000000
+      internalID: 7403326949851020616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IngredientSheet_32
+      rect:
+        serializedVersion: 2
+        x: 1129
+        y: 148
+        width: 48
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5968dfd504a6446b0800000000000000
+      internalID: -5313004835702995307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IngredientSheet_33
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 115
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1648c7cf910d4ebd0800000000000000
+      internalID: -2601725874684525471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IngredientSheet_34
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 119
+        width: 12
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a8468d9166608380800000000000000
+      internalID: -8971057888281343833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IngredientSheet_35
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 106
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9375df9ff9c1c040800000000000000
+      internalID: 4666232788667954077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IngredientSheet_36
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 105
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1cb2b491b624deb0800000000000000
+      internalID: -4696085967294776293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IngredientSheet_37
+      rect:
+        serializedVersion: 2
+        x: 1137
+        y: 109
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0857e10649aa8460800000000000000
+      internalID: 7244789068723607567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IngredientSheet_38
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 106
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e751c77810097cd90800000000000000
+      internalID: -7077529953147021954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IngredientSheet_39
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 103
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c38e2cda2deda0660800000000000000
+      internalID: 7352934338075486268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IngredientSheet_40
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 95
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f21b1de742d78d570800000000000000
+      internalID: 8491674693107036463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IngredientSheet_41
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 98
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65e55f1b1e8c61eb0800000000000000
+      internalID: -4749387885336764842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IngredientSheet_42
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 97
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7662b2802e29ecf40800000000000000
+      internalID: 5750695273696011879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IngredientSheet_43
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 84
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e5eef76d45a18d80800000000000000
+      internalID: -8250131290490214942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IngredientSheet_44
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 23
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d8b496b2f59373e0800000000000000
+      internalID: -2057135735100360487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IngredientSheet_45
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 21
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e26bb6eeba892aa70800000000000000
+      internalID: 8836793283061200430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      IngredientSheet_0: 8952114138058362400
+      IngredientSheet_1: 6698745946965258290
+      IngredientSheet_10: -7793291686931580256
+      IngredientSheet_11: 5882535923440123868
+      IngredientSheet_12: 8797019243001093181
+      IngredientSheet_13: -4440360260728498440
+      IngredientSheet_14: 3018058938525993092
+      IngredientSheet_15: -2887800830360044153
+      IngredientSheet_16: -6177317561595119037
+      IngredientSheet_17: 9152318548191744693
+      IngredientSheet_18: 4395804895819281229
+      IngredientSheet_19: 316571966714875671
+      IngredientSheet_2: -2190681652675536361
+      IngredientSheet_20: -6653302014845099747
+      IngredientSheet_21: 1389367070882564573
+      IngredientSheet_22: 492206428459066767
+      IngredientSheet_23: 3431647525625727498
+      IngredientSheet_24: 6708544046013706494
+      IngredientSheet_25: 6978969234654578614
+      IngredientSheet_26: -3760853159707370977
+      IngredientSheet_27: -6636744349199874428
+      IngredientSheet_28: 832733687106168640
+      IngredientSheet_29: -8934976171490811921
+      IngredientSheet_3: -3322130960179154306
+      IngredientSheet_30: 6624534887009497100
+      IngredientSheet_31: 7403326949851020616
+      IngredientSheet_32: -5313004835702995307
+      IngredientSheet_33: -2601725874684525471
+      IngredientSheet_34: -8971057888281343833
+      IngredientSheet_35: 4666232788667954077
+      IngredientSheet_36: -4696085967294776293
+      IngredientSheet_37: 7244789068723607567
+      IngredientSheet_38: -7077529953147021954
+      IngredientSheet_39: 7352934338075486268
+      IngredientSheet_4: 7907216414537787519
+      IngredientSheet_40: 8491674693107036463
+      IngredientSheet_41: -4749387885336764842
+      IngredientSheet_42: 5750695273696011879
+      IngredientSheet_43: -8250131290490214942
+      IngredientSheet_44: -2057135735100360487
+      IngredientSheet_45: 8836793283061200430
+      IngredientSheet_5: 516556784301138074
+      IngredientSheet_6: 5523786476830663351
+      IngredientSheet_7: 3891460287681487675
+      IngredientSheet_8: -1678899024888183536
+      IngredientSheet_9: 5165938647406063891
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

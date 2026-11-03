@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: 1389714688113487ca0ba1e348782a88
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8962502927900196539
+    second: FoxWalkSheet_0
+  - first:
+      213: 4044391185270603449
+    second: FoxWalkSheet_1
+  - first:
+      213: 8893386037071666038
+    second: FoxWalkSheet_2
+  - first:
+      213: 4402237241164511541
+    second: FoxWalkSheet_3
+  - first:
+      213: 8729407240395294343
+    second: FoxWalkSheet_4
+  - first:
+      213: -6933260464335765272
+    second: FoxWalkSheet_5
+  - first:
+      213: -677229826798334625
+    second: FoxWalkSheet_6
+  - first:
+      213: 2445898464051107719
+    second: FoxWalkSheet_7
+  - first:
+      213: 8091243593685017763
+    second: FoxWalkSheet_8
+  - first:
+      213: 8745219932752457306
+    second: FoxWalkSheet_9
+  - first:
+      213: 6591336181447071744
+    second: FoxWalkSheet_10
+  - first:
+      213: -7227583682875756475
+    second: FoxWalkSheet_11
+  - first:
+      213: -839512023961782113
+    second: FoxWalkSheet_12
+  - first:
+      213: -7662957026546088232
+    second: FoxWalkSheet_13
+  - first:
+      213: -1443889411341307800
+    second: FoxWalkSheet_14
+  - first:
+      213: 7182141580078397694
+    second: FoxWalkSheet_15
+  - first:
+      213: 5607108641881624253
+    second: FoxWalkSheet_16
+  - first:
+      213: 8443716012596838248
+    second: FoxWalkSheet_17
+  - first:
+      213: 5569560584677380852
+    second: FoxWalkSheet_18
+  - first:
+      213: -4225486861820958496
+    second: FoxWalkSheet_19
+  - first:
+      213: 2074390527596378751
+    second: FoxWalkSheet_20
+  - first:
+      213: 3864595024680208471
+    second: FoxWalkSheet_21
+  - first:
+      213: -5919034347885844169
+    second: FoxWalkSheet_22
+  - first:
+      213: 4171569384711962021
+    second: FoxWalkSheet_23
+  - first:
+      213: -7392675337101190267
+    second: FoxWalkSheet_24
+  - first:
+      213: -3092947424389490659
+    second: FoxWalkSheet_25
+  - first:
+      213: 2590114703728479808
+    second: FoxWalkSheet_26
+  - first:
+      213: 4224267620116992438
+    second: FoxWalkSheet_27
+  - first:
+      213: 3406851330767182823
+    second: FoxWalkSheet_28
+  - first:
+      213: 5823564037254680823
+    second: FoxWalkSheet_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: FoxWalkSheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 680
+        height: 1254
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbeb3e37de4316c70800000000000000
+      internalID: 8962502927900196539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FoxWalkSheet_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1225
+        width: 7
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9be76cada50902830800000000000000
+      internalID: 4044391185270603449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FoxWalkSheet_2
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 0
+        width: 653
+        height: 1254
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67b53164b77ab6b70800000000000000
+      internalID: 8893386037071666038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FoxWalkSheet_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1189
+        width: 11
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5393b906273e71d30800000000000000
+      internalID: 4402237241164511541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FoxWalkSheet_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1146
+        width: 35
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7860c7f72a5152970800000000000000
+      internalID: 8729407240395294343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FoxWalkSheet_5
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 1158
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e0c108775c18cf90800000000000000
+      internalID: -6933260464335765272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FoxWalkSheet_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 966
+        width: 17
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5dc2668f0ff996f0800000000000000
+      internalID: -677229826798334625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FoxWalkSheet_7
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 1046
+        width: 8
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7879072b1b391f120800000000000000
+      internalID: 2445898464051107719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FoxWalkSheet_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 859
+        width: 7
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a420c0ed2fd94070800000000000000
+      internalID: 8091243593685017763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FoxWalkSheet_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 793
+        width: 5
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5e2066d1334d5970800000000000000
+      internalID: 8745219932752457306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FoxWalkSheet_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 746
+        width: 6
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 008155aa551297b50800000000000000
+      internalID: 6591336181447071744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FoxWalkSheet_11
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 773
+        width: 27
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 540f7cd0fe672bb90800000000000000
+      internalID: -7227583682875756475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FoxWalkSheet_12
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 696
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f98b61b13447954f0800000000000000
+      internalID: -839512023961782113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FoxWalkSheet_13
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 660
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d603a73f25b7a590800000000000000
+      internalID: -7662957026546088232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FoxWalkSheet_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 519
+        width: 5
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 860bd0efa3646fbe0800000000000000
+      internalID: -1443889411341307800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FoxWalkSheet_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 471
+        width: 5
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef8b227e6b71ca360800000000000000
+      internalID: 7182141580078397694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FoxWalkSheet_16
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 473
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbe80602a9370dd40800000000000000
+      internalID: 5607108641881624253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FoxWalkSheet_17
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 421
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86fbc1b0afa1e2570800000000000000
+      internalID: 8443716012596838248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FoxWalkSheet_18
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 341
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f256bcc7dd0b4d40800000000000000
+      internalID: 5569560584677380852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FoxWalkSheet_19
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 322
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e8e416361e0c55c0800000000000000
+      internalID: -4225486861820958496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FoxWalkSheet_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 214
+        width: 5
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7a31dab137b9cc10800000000000000
+      internalID: 2074390527596378751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FoxWalkSheet_21
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 222
+        width: 10
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7584ece03bcc1a530800000000000000
+      internalID: 3864595024680208471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FoxWalkSheet_22
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 143
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 739ade8fe9d5bdda0800000000000000
+      internalID: -5919034347885844169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FoxWalkSheet_23
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 69
+        width: 7
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5adb6a3e04464e930800000000000000
+      internalID: 4171569384711962021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FoxWalkSheet_24
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 83
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58bda40f2f0f76990800000000000000
+      internalID: -7392675337101190267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FoxWalkSheet_25
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 97
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d181e4464b4a315d0800000000000000
+      internalID: -3092947424389490659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FoxWalkSheet_26
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 68
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04e804b999fe1f320800000000000000
+      internalID: 2590114703728479808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FoxWalkSheet_27
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 47
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b11245f40d9f9a30800000000000000
+      internalID: 4224267620116992438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FoxWalkSheet_28
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ebd1fc2c31974f20800000000000000
+      internalID: 3406851330767182823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FoxWalkSheet_29
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 0
+        width: 139
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f01e4723a471d050800000000000000
+      internalID: 5823564037254680823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      FoxWalkSheet_0: 8962502927900196539
+      FoxWalkSheet_1: 4044391185270603449
+      FoxWalkSheet_10: 6591336181447071744
+      FoxWalkSheet_11: -7227583682875756475
+      FoxWalkSheet_12: -839512023961782113
+      FoxWalkSheet_13: -7662957026546088232
+      FoxWalkSheet_14: -1443889411341307800
+      FoxWalkSheet_15: 7182141580078397694
+      FoxWalkSheet_16: 5607108641881624253
+      FoxWalkSheet_17: 8443716012596838248
+      FoxWalkSheet_18: 5569560584677380852
+      FoxWalkSheet_19: -4225486861820958496
+      FoxWalkSheet_2: 8893386037071666038
+      FoxWalkSheet_20: 2074390527596378751
+      FoxWalkSheet_21: 3864595024680208471
+      FoxWalkSheet_22: -5919034347885844169
+      FoxWalkSheet_23: 4171569384711962021
+      FoxWalkSheet_24: -7392675337101190267
+      FoxWalkSheet_25: -3092947424389490659
+      FoxWalkSheet_26: 2590114703728479808
+      FoxWalkSheet_27: 4224267620116992438
+      FoxWalkSheet_28: 3406851330767182823
+      FoxWalkSheet_29: 5823564037254680823
+      FoxWalkSheet_3: 4402237241164511541
+      FoxWalkSheet_4: 8729407240395294343
+      FoxWalkSheet_5: -6933260464335765272
+      FoxWalkSheet_6: -677229826798334625
+      FoxWalkSheet_7: 2445898464051107719
+      FoxWalkSheet_8: 8091243593685017763
+      FoxWalkSheet_9: 8745219932752457306
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
