@@ -23,7 +23,6 @@ public static class BakeryPlayCheck
     static StringBuilder report;
     static bool active, hadBest;
     static int oldBest;
-    static float pausedTime;
     static Vector2 pausedPosition;
     static Sprite previousFrame;
     static int runtimeErrors;
@@ -39,8 +38,8 @@ public static class BakeryPlayCheck
     {
         if(change==PlayModeStateChange.EnteredPlayMode && SessionState.GetBool(Flag,false))
         {
-            active=true;step=0;at=EditorApplication.timeSinceStartup;report=new StringBuilder("Fox & Flour integration checks\n");runtimeErrors=0;
-            hadBest=PlayerPrefs.HasKey("FoxAndFlour.BestScore.v1");oldBest=PlayerPrefs.GetInt("FoxAndFlour.BestScore.v1",0);
+            active=true;step=0;at=EditorApplication.timeSinceStartup;report=new StringBuilder("Fox & Sock integration checks\n");runtimeErrors=0;
+            hadBest=PlayerPrefs.HasKey(BakeryGame.BestKey+".5");oldBest=PlayerPrefs.GetInt(BakeryGame.BestKey+".5",0);
             Application.logMessageReceived+=Log;EditorApplication.update+=Tick;
         }
         if(change==PlayModeStateChange.ExitingPlayMode && active) Finish(false,"Play mode ended before checks completed.");
@@ -78,46 +77,46 @@ public static class BakeryPlayCheck
                     Check(game.fox.transform.position.x>.47f && game.fox.transform.position.x<.70f,"A keyboard dash into the left wall stops at the wall.");
                     Check(game.fox.visual.sprite!=previousFrame,"Moving left selects a directional walk frame.");
                     Check(game.fox.DashCharge<1,"Dashing consumes the cooldown meter.");
-                    SendKeys();Touch(Ingredient.Flour);Next();break;
+                    SendKeys();Touch(Ingredient.Sock);Next();break;
                 case 2:
                     if(elapsed<.14)return;
-                    Check(game.HasFlour,"A physics trigger collects flour.");Touch(Ingredient.Sugar);Next();break;
+                    Check(game.HasSock,"A physics trigger collects flour.");Touch(Ingredient.Soap);Next();break;
                 case 3:
                     if(elapsed<.14)return;
-                    Check(game.HasSugar,"A physics trigger collects sugar.");Touch(game.RequestedFlavor);Next();break;
+                    Check(game.HasSoap,"A physics trigger collects sugar.");Touch(game.RequestedFlavor);Next();break;
                 case 4:
                     if(elapsed<.14)return;
                     Check(game.Score==100&&game.PerfectCookies==1,"Matching ingredients automatically creates a 100-point cookie.");Next();break;
                 case 5:
                     if(elapsed<.65)return;
                     Check(Object.FindObjectsByType<IngredientPickup>().Length==4,"Completing a cookie spawns a fresh batch.");
-                    Touch(game.RequestedFlavor==Ingredient.Chocolate?Ingredient.Berry:Ingredient.Chocolate);Next();break;
+                    Touch(game.RequestedFlavor==Ingredient.Bolt?Ingredient.Pickle:Ingredient.Bolt);Next();break;
                 case 6:
                     if(elapsed<.14)return;
-                    Check(game.PickedFlavor.HasValue&&game.PickedFlavor.Value!=game.RequestedFlavor,"The alternate flavor is accepted as a happy accident.");Touch(Ingredient.Flour);Next();break;
+                    Check(game.PickedFlavor.HasValue&&game.PickedFlavor.Value!=game.RequestedFlavor,"The alternate flavor is accepted as a happy accident.");Touch(Ingredient.Sock);Next();break;
                 case 7:
                     if(elapsed<.14)return;
-                    Touch(Ingredient.Sugar);Next();break;
+                    Touch(Ingredient.Soap);Next();break;
                 case 8:
                     if(elapsed<.14)return;
-                    Check(game.Score==160&&game.SurpriseCookies==1&&game.Streak==0,"A surprise cookie adds 60 points and resets the perfect streak.");
-                    game.TogglePause();pausedTime=game.TimeLeft;pausedPosition=game.fox.transform.position;SendKeys(Key.W);Next();break;
+                    Check(game.Score==200&&game.SurpriseCookies==1&&game.Streak==0,"A surprise cookie adds 100 points and resets the perfect streak.");
+                    game.TogglePause();pausedPosition=game.fox.transform.position;SendKeys(Key.W);Next();break;
                 case 9:
                     SendKeys(Key.W);if(elapsed<.30)return;
-                    Check(game.State==RoundState.Paused&&Mathf.Abs(game.TimeLeft-pausedTime)<.01f,"Pause freezes the countdown.");
+                    Check(game.State==RoundState.Paused,"Pause keeps the batch on hold.");
                     Check(Vector2.Distance(pausedPosition,game.fox.transform.position)<.05f,"Pause freezes player movement.");
-                    SendKeys();game.TogglePause();game.roundSeconds=1.35f;game.StartRound();Touch(Ingredient.Flour);Next();break;
+                    SendKeys();game.TogglePause();game.cookieGoal=1;game.StartRound();Touch(Ingredient.Sock);Next();break;
                 case 10:
-                    if(elapsed<.14)return;Touch(Ingredient.Sugar);Next();break;
+                    if(elapsed<.14)return;Touch(Ingredient.Soap);Next();break;
                 case 11:
                     if(elapsed<.14)return;Touch(game.RequestedFlavor);Next();break;
                 case 12:
-                    if(elapsed<1.5)return;
-                    Check(game.State==RoundState.Results&&game.TimeLeft==0,"Timer expiry reaches the results screen.");
-                    Check(game.Score==100&&game.Best>=100&&PlayerPrefs.GetInt("FoxAndFlour.BestScore.v1")==game.Best,"Results persist the personal best.");
+                    if(elapsed<2.1)return;
+                    Check(game.State==RoundState.Results&&game.CookiesMade==1,"Reaching the cookie goal reaches the results screen.");
+                    Check(game.Score==100&&game.Best>=100&&PlayerPrefs.GetInt(BakeryGame.BestKey+".1")==game.Best,"Results persist the personal best.");
                     Check(Object.FindObjectsByType<IngredientPickup>().Length==0,"Results clear the remaining pickups.");
-                    game.roundSeconds=45;game.StartRound();
-                    Check(game.Score==0&&game.CookiesMade==0&&game.TimeLeft>44.9f,"Retry resets the score, cookies, and full timer.");
+                    game.cookieGoal=5;game.StartRound();
+                    Check(game.Score==0&&game.CookiesMade==0&&game.CookieGoal==5,"Retry resets the score, cookies, and batch goal.");
                     Check(runtimeErrors==0,"The checked round produced no runtime errors.");
                     Finish(true,"All gameplay checks passed.");break;
             }
@@ -153,7 +152,7 @@ public static class BakeryPlayCheck
     {
         if(!active)return;active=false;EditorApplication.update-=Tick;Application.logMessageReceived-=Log;SessionState.SetBool(Flag,false);
         if(keyboard!=null){SendKeys();InputSystem.RemoveDevice(keyboard);keyboard=null;}
-        if(hadBest)PlayerPrefs.SetInt("FoxAndFlour.BestScore.v1",oldBest);else PlayerPrefs.DeleteKey("FoxAndFlour.BestScore.v1");PlayerPrefs.Save();
+        if(hadBest)PlayerPrefs.SetInt(BakeryGame.BestKey+".5",oldBest);else PlayerPrefs.DeleteKey(BakeryGame.BestKey+".5");PlayerPrefs.Save();
         report.AppendLine((success?"SUCCESS: ":"FAILED: ")+message);Directory.CreateDirectory(Path.GetDirectoryName(Report));File.WriteAllText(Report,report.ToString());
         if(success)Debug.Log(message);else Debug.LogError(message);
         EditorApplication.isPlaying=false;

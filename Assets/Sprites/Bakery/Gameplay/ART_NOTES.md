@@ -14,3 +14,16 @@ Create a production game animation sprite sheet based on this exact fox baker ch
 ## Ingredient sheet prompt
 
 Production pixel art icon sprite sheet for a cozy pink bakery game. Exactly SIX separate icons on transparent alpha in a uniform 3 columns by 2 rows grid, one centered isolated icon per cell, generous equal transparent margins. Top row left to right: (1) small tan paper FLOUR BAG tied at the top with a tiny wheat graphic, no lettering; (2) white SUGAR JAR with pink lid and visible sugar sparkle, no lettering; (3) three dark brown CHOCOLATE CHUNKS. Bottom row left to right: (4) three bright red STRAWBERRIES with green leaves; (5) golden chocolate chip COOKIE; (6) pink berry COOKIE. Chunky crisp 16-bit pixel art with dark brown outlines, warm cream/orange/pink palette matching a cozy fox baker game. Simple readable silhouettes at 40 pixels. No words, no labels, no shadows, no background, no border, no grid lines. All icons equal visual footprint and whole within cells. Output square transparent PNG.
+
+
+# Absurd cookie art
+
+Generated with the built-in image generation tool, November 4, 2026.
+
+Saved project sheet: `/Users/matthewdelpreto/My project/Assets/Sprites/Bakery/Gameplay/OddIngredientSheet.png`
+
+Unity slices: the same folder, `OddIngredient_00.png` through `OddIngredient_05.png` (sock, soap, bolt, pickle, Bubble-Bolt Crunch cookie, Sock-Pickle Swirl cookie). Original ingredient art remains available.
+
+## Final prompt
+
+Use case: stylized-concept. Asset type: transparent pixel-art game sprite sheet for a cozy pink bakery game. Create exactly 6 separate icons in a precise 3-column by 2-row equal-cell grid, generous transparent empty margins, no labels or text. Read left to right top row: one crumpled purple striped sock, one pink bar of soap with a few bubbles, one large silver hex-head metal bolt. Bottom row: one green bumpy pickle, one round golden cookie with tiny silver bolts sticking out and pink soap bubbles, one round pink cookie with green pickle chunks and a little purple sock cuff sticking out. Whimsical cartoon Task Failed Successfully cooking game. Crisp chunky pixel art, dark plum outlines, warm highlights, readable silhouettes, consistent orthographic icon view, no ground shadows, no background. All 6 objects fully contained within their cells, same visual scale. Actual transparent alpha background.

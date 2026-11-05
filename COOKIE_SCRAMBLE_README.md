@@ -1,14 +1,14 @@
-# Fox & Flour: Cookie Scramble
+# Cookie Catastrophe
 
 Open Assets/Scenes/BakeryScene.unity and press Play.
 
-- Enter starts or retries a 45-second round.
+- Enter starts or retries a batch of five cookies. There is no time limit. A stopwatch tracks active play and stops as soon as the final cookie is made; pauses stop the clock. The fastest completed batch is saved separately for each cookie goal.
 - WASD / arrows move the fox. Space dashes; the bottom meter shows the cooldown.
-- Touch flour, sugar, and one flavor to automatically make a cookie.
-- Match the requested chocolate/berry flavor for 100 points, plus a streak bonus. The other flavor makes a surprise cookie worth 60 points.
+- Touch a sock, soap, and either a bolt or pickle to automatically make a ridiculous cookie.
+- Match the requested Bubble-Bolt Crunch or Sock-Pickle Swirl for 100 points, plus a consecutive-order bonus. The other ingredient makes a happy accident worth 100 points. Every cookie advances the goal.
 - Escape pauses/resumes. M toggles sound.
-- Your personal best is saved locally.
+- The batch ends after the fifth cookie. Your personal best is saved locally for each cookie goal. Change Cookie Goal on the BakeryGame component to adjust batch length.
 
-The room is built from the original tile and prop pack. FoxWalkSheet is a generated animation derivative of the original fox. The sixteen directional frames are sliced and normalized by the editor setup. The six ingredient/cookie icons were generated to match the bakery. Audio cues are synthesized in BakeryGame.cs.
+The room is built from the original tile and prop pack. FoxWalkSheet is a generated animation derivative of the original fox. The sixteen directional frames are sliced and normalized by the editor setup. The six OddIngredient icons and cookies were generated to match the absurd baking theme; original art is retained. Audio cues are synthesized in BakeryGame.cs.
 
-Scripts are in Assets/Scripts/Bakery. Room and game setup commands are under Tools > Bakery. Rebuilding the original reference layout removes gameplay, so use Install Playable Cookie Scramble afterward.
+Scripts are in Assets/Scripts/Bakery. Room and game setup commands are under Tools > Bakery. Rebuilding the original reference layout removes gameplay, so use Install Playable Cookie Catastrophe afterward.

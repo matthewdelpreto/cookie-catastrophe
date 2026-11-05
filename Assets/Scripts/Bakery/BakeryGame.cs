@@ -8,7 +8,7 @@ namespace FoxAndFlour
     public enum RoundState { Ready, Playing, Paused, Results }
     public enum BakerySound { Pickup, Dash, PerfectCookie, SurpriseCookie, Finish, Click }
 
-    /// <summary>One self-contained 45-second round. Touch ingredients; complete cookies automatically.</summary>
+    /// <summary>One self-contained cookie-goal batch with no time limit. Touch ingredients; complete cookies automatically.</summary>
     public sealed class BakeryGame : MonoBehaviour
     {
         public FoxMotor fox;
@@ -16,19 +16,39 @@ namespace FoxAndFlour
         public Sprite[] cookieSprites;
         public Sprite haloSprite;
         public Sprite dustSprite;
-        public float roundSeconds = 45;
+        [Min(1)] public int cookieGoal = 5;
+        public int CookieGoal => Mathf.Max(1, cookieGoal);
+        public const string BestKey = "FoxAndFlour.CookieGoal.BestScore.v2";
+        string BestForGoal => BestKey + "." + CookieGoal;
+        string FastestForGoal => "FoxAndFlour.CookieGoal.FastestSeconds.v1." + CookieGoal;
+        double elapsedBeforeSegment, stopwatchStartedAt;
+        bool stopwatchRunning;
+        // The stopwatch measures active play, including time between recipes, but excludes pauses
+        // and the final celebration. Freeze it at the exact pickup that completes the goal.
+        public double ElapsedSeconds => elapsedBeforeSegment + (stopwatchRunning ? Time.unscaledTimeAsDouble - stopwatchStartedAt : 0);
+        public float FastestSeconds { get; private set; }
+        public bool IsNewTimeRecord { get; private set; }
+        public static string FormatTime(double seconds)
+        {
+            long hundredths = (long)System.Math.Floor(System.Math.Max(0, seconds) * 100);
+            return (hundredths / 6000).ToString("00") + ":" + ((hundredths / 100) % 60).ToString("00") + "." + (hundredths % 100).ToString("00");
+        }
+        void StopStopwatch()
+        {
+            elapsedBeforeSegment = ElapsedSeconds;
+            stopwatchRunning = false;
+        }
         public RoundState State { get; private set; } = RoundState.Ready;
         public bool IsPlaying => State == RoundState.Playing;
-        public float TimeLeft { get; private set; }
         public int Score { get; private set; }
         public int Best { get; private set; }
         public int PerfectCookies { get; private set; }
         public int SurpriseCookies { get; private set; }
         public int Streak { get; private set; }
-        public bool HasFlour { get; private set; }
-        public bool HasSugar { get; private set; }
+        public bool HasSock { get; private set; }
+        public bool HasSoap { get; private set; }
         public Ingredient? PickedFlavor { get; private set; }
-        public Ingredient RequestedFlavor { get; private set; } = Ingredient.Chocolate;
+        public Ingredient RequestedFlavor { get; private set; } = Ingredient.Bolt;
         public bool Muted { get; private set; }
         public string Toast { get; private set; } = "";
         public bool ToastIsSurprise { get; private set; }
@@ -48,16 +68,16 @@ namespace FoxAndFlour
         };
         void Awake()
         {
-            Best = PlayerPrefs.GetInt("FoxAndFlour.BestScore.v1", 0);
+            Best = PlayerPrefs.GetInt(BestForGoal, 0);
+            FastestSeconds = PlayerPrefs.GetFloat(FastestForGoal, 0);
             Muted = PlayerPrefs.GetInt("FoxAndFlour.Muted.v1", 0) == 1;
-            TimeLeft = roundSeconds;
             audioSource = gameObject.AddComponent<AudioSource>();
             audioSource.playOnAwake = false;
             audioSource.spatialBlend = 0;
             audioSource.volume = .30f;
             sounds = new[] { Tone("Pickup", .10f, 660, 990), Tone("Dash", .12f, 420, 160), Tone("Perfect cookie", .32f, 523, 784, true), Tone("Happy accident", .27f, 440, 659, true), Tone("Round finished", .50f, 784, 392, true), Tone("Click", .07f, 440, 550) };
             pickupRoot = new GameObject("Live ingredient pickups").transform;
-            effectRoot = new GameObject("Flour and pickup effects").transform;
+            effectRoot = new GameObject("Sock and pickup effects").transform;
             hud = gameObject.AddComponent<BakeryHUD>();
             hud.Build(this);
             fox.game = this;
@@ -86,20 +106,27 @@ namespace FoxAndFlour
             if (!IsPlaying) return;
             toastLeft = Mathf.Max(0, toastLeft - Time.deltaTime);
             duplicateHintCooldown = Mathf.Max(0, duplicateHintCooldown - Time.deltaTime);
-            TimeLeft = Mathf.Max(0, TimeLeft - Time.deltaTime);
-            if (TimeLeft <= 0) { EndRound(); return; }
             if (nextRecipeIn > 0)
             {
                 nextRecipeIn -= Time.deltaTime;
-                if (nextRecipeIn <= 0) BeginRecipe();
+                if (nextRecipeIn <= 0)
+                {
+                    if (CookiesMade >= CookieGoal) EndRound();
+                    else BeginRecipe();
+                }
             }
         }
         public void StartRound()
         {
+            Best = PlayerPrefs.GetInt(BestForGoal, 0);
+            FastestSeconds = PlayerPrefs.GetFloat(FastestForGoal, 0);
             ClearPickups();
             foreach (Transform effect in effectRoot) Destroy(effect.gameObject);
             Score = PerfectCookies = SurpriseCookies = Streak = 0;
-            TimeLeft = roundSeconds;
+            elapsedBeforeSegment = 0;
+            stopwatchStartedAt = Time.unscaledTimeAsDouble;
+            stopwatchRunning = true;
+            IsNewTimeRecord = false;
             toastLeft = nextRecipeIn = 0;
             State = RoundState.Playing;
             fox.ResetForRound(new Vector2(8, 1.15f));
@@ -108,8 +135,17 @@ namespace FoxAndFlour
         }
         public void TogglePause()
         {
-            if (State == RoundState.Playing) State = RoundState.Paused;
-            else if (State == RoundState.Paused) State = RoundState.Playing;
+            if (State == RoundState.Playing)
+            {
+                StopStopwatch();
+                State = RoundState.Paused;
+            }
+            else if (State == RoundState.Paused)
+            {
+                State = RoundState.Playing;
+                stopwatchStartedAt = Time.unscaledTimeAsDouble;
+                stopwatchRunning = CookiesMade < CookieGoal;
+            }
             PlaySound(BakerySound.Click);
         }
         public void ToggleMute()
@@ -121,34 +157,36 @@ namespace FoxAndFlour
         }
         void BeginRecipe()
         {
-            HasFlour = HasSugar = false;
+            HasSock = HasSoap = false;
             PickedFlavor = null;
-            RequestedFlavor = Random.value < .5f ? Ingredient.Chocolate : Ingredient.Berry;
+            RequestedFlavor = Random.value < .5f ? Ingredient.Bolt : Ingredient.Pickle;
             SpawnBatch();
         }
         public bool TryCollect(Ingredient ingredient)
         {
-            if (!IsPlaying || nextRecipeIn > 0) return false;
-            if ((ingredient == Ingredient.Flour && HasFlour) || (ingredient == Ingredient.Sugar && HasSugar) || ((ingredient == Ingredient.Chocolate || ingredient == Ingredient.Berry) && PickedFlavor.HasValue)) return false;
-            if (ingredient == Ingredient.Flour) HasFlour = true;
-            else if (ingredient == Ingredient.Sugar) HasSugar = true;
+            if (!IsPlaying || nextRecipeIn > 0 || CookiesMade >= CookieGoal) return false;
+            if ((ingredient == Ingredient.Sock && HasSock) || (ingredient == Ingredient.Soap && HasSoap) || ((ingredient == Ingredient.Bolt || ingredient == Ingredient.Pickle) && PickedFlavor.HasValue)) return false;
+            if (ingredient == Ingredient.Sock) HasSock = true;
+            else if (ingredient == Ingredient.Soap) HasSoap = true;
             else
             {
                 PickedFlavor = ingredient;
-                if (ingredient != RequestedFlavor) ShowToast("Wrong flavor? A happy accident is still a cookie!", true, 1.5f);
+                if (ingredient != RequestedFlavor) ShowToast("Wrong ingredient? The customer calls it gourmet!", true, 1.5f);
             }
             PlaySound(BakerySound.Pickup);
-            if (HasFlour && HasSugar && PickedFlavor.HasValue) CompleteCookie();
+            if (HasSock && HasSoap && PickedFlavor.HasValue) CompleteCookie();
             return true;
         }
         void CompleteCookie()
         {
+            if (CookiesMade + 1 >= CookieGoal) StopStopwatch();
             bool perfect = PickedFlavor.Value == RequestedFlavor;
             int points;
             if (perfect) { Streak++; PerfectCookies++; points = 100 + Mathf.Min(Streak - 1, 3) * 10; }
-            else { Streak = 0; SurpriseCookies++; points = 60; }
+            else { Streak = 0; SurpriseCookies++; points = 100; }
             Score += points;
-            ShowToast(perfect ? "Perfect cookie!  +" + points : "Task failed successfully!  Surprise cookie  +" + points, !perfect, 1.6f);
+            string cookieName = PickedFlavor.Value == Ingredient.Pickle ? "Sock-Pickle Swirl" : "Bubble-Bolt Crunch";
+            ShowToast(cookieName + (perfect ? "! Order matched  +" : "! Happy accident  +") + points, !perfect, 2.3f);
             PlaySound(perfect ? BakerySound.PerfectCookie : BakerySound.SurpriseCookie);
             SpawnDust(fox.transform.position + Vector3.up * .3f, 10);
             // A brief cookie pop makes completion readable even while the player keeps moving.
@@ -156,20 +194,28 @@ namespace FoxAndFlour
             reward.transform.SetParent(effectRoot, false);
             reward.transform.position = fox.transform.position + Vector3.up * .85f;
             var rewardRenderer = reward.GetComponent<SpriteRenderer>();
-            rewardRenderer.sprite = cookieSprites[PickedFlavor.Value == Ingredient.Berry ? 1 : 0];
+            rewardRenderer.sprite = cookieSprites[PickedFlavor.Value == Ingredient.Pickle ? 1 : 0];
             rewardRenderer.sortingOrder = 1200;
             reward.transform.localScale = Vector3.one * (.6f / Mathf.Max(rewardRenderer.sprite.bounds.size.x, rewardRenderer.sprite.bounds.size.y));
             reward.GetComponent<FlourPuff>().velocity = Vector2.up * .5f;
             reward.GetComponent<FlourPuff>().lifetime = .8f;
             // Give the reward time to register and prevent collecting two batches in one physics step.
-            nextRecipeIn = .48f;
+            nextRecipeIn = CookiesMade >= CookieGoal ? 1.8f : .65f;
             ClearPickups();
         }
         void EndRound()
         {
+            StopStopwatch();
             State = RoundState.Results;
+            if (CookiesMade >= CookieGoal && (FastestSeconds <= 0 || ElapsedSeconds < FastestSeconds))
+            {
+                FastestSeconds = (float)ElapsedSeconds;
+                IsNewTimeRecord = true;
+                PlayerPrefs.SetFloat(FastestForGoal, FastestSeconds);
+                PlayerPrefs.Save();
+            }
             ClearPickups();
-            if (Score > Best) { Best = Score; PlayerPrefs.SetInt("FoxAndFlour.BestScore.v1", Best); PlayerPrefs.Save(); }
+            if (Score > Best) { Best = Score; PlayerPrefs.SetInt(BestForGoal, Best); PlayerPrefs.Save(); }
             PlaySound(BakerySound.Finish);
         }
         void ShowToast(string message, bool surprise, float seconds) { Toast = message; ToastIsSurprise = surprise; toastLeft = seconds; }
@@ -207,7 +253,7 @@ namespace FoxAndFlour
             halo.transform.SetParent(go.transform, false);
             halo.transform.localPosition = new Vector3(0, .08f, 0);
             var haloRenderer = halo.GetComponent<SpriteRenderer>(); haloRenderer.sprite = haloSprite; haloRenderer.sortingOrder = 0;
-            haloRenderer.color = ingredient == Ingredient.Berry ? new Color(1, .52f, .68f, .55f) : new Color(1, .88f, .45f, .6f);
+            haloRenderer.color = ingredient == Ingredient.Pickle ? new Color(1, .52f, .68f, .55f) : new Color(1, .88f, .45f, .6f);
             halo.transform.localScale = new Vector3(.8f / haloSprite.bounds.size.x, .48f / haloSprite.bounds.size.y, 1);
             var icon = new GameObject("Ingredient icon", typeof(SpriteRenderer)); icon.transform.SetParent(go.transform, false); icon.transform.localPosition = new Vector3(0, .29f, 0);
             var renderer = icon.GetComponent<SpriteRenderer>(); renderer.sprite = ingredientSprites[(int)ingredient]; renderer.sortingOrder = 1;
@@ -227,7 +273,7 @@ namespace FoxAndFlour
             if (!dustSprite) return;
             for (int i = 0; i < count; i++)
             {
-                var go = new GameObject("Flour puff", typeof(SpriteRenderer), typeof(FlourPuff)); go.transform.SetParent(effectRoot, false); go.transform.position = position;
+                var go = new GameObject("Sock puff", typeof(SpriteRenderer), typeof(FlourPuff)); go.transform.SetParent(effectRoot, false); go.transform.position = position;
                 float size = Random.Range(.09f, .19f); go.transform.localScale = Vector3.one * (size / dustSprite.bounds.size.x);
                 var renderer = go.GetComponent<SpriteRenderer>(); renderer.sprite = dustSprite; renderer.sortingOrder = 1100;
                 go.GetComponent<FlourPuff>().velocity = Random.insideUnitCircle * .7f;

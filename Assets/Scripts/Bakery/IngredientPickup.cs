@@ -3,7 +3,7 @@ using UnityEngine.Rendering;
 
 namespace FoxAndFlour
 {
-    public enum Ingredient { Flour, Sugar, Chocolate, Berry }
+    public enum Ingredient { Sock, Soap, Bolt, Pickle }
     public sealed class IngredientPickup : MonoBehaviour
     {
         public Ingredient ingredient;

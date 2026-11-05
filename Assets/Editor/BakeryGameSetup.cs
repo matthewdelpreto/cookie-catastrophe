@@ -16,7 +16,7 @@ public static class BakeryGameSetup
     const string Pieces = "Assets/Sprites/Bakery/RoomPieces";
     const string Outputs = "/Users/matthewdelpreto/Documents/Codex/2026-10-30/if-i/outputs";
 
-    [MenuItem("Tools/Bakery/1 - Polish Room for Cookie Scramble")]
+    [MenuItem("Tools/Bakery/1 - Polish Room for Cookie Catastrophe")]
     public static void PolishRoom()
     {
         var scene = EditorSceneManager.OpenScene(ScenePath, OpenSceneMode.Single);
@@ -71,18 +71,18 @@ public static class BakeryGameSetup
         Debug.Log("Room polished: softer floor joins, grounded furniture, wider rear aisle, depth sorting, and a closed map boundary.");
     }
 
-    [MenuItem("Tools/Bakery/2 - Install Playable Cookie Scramble")]
+    [MenuItem("Tools/Bakery/2 - Install Playable Cookie Catastrophe")]
     public static void InstallGame()
     {
         var scene = EditorSceneManager.OpenScene(ScenePath,OpenSceneMode.Single);
         if (!GameObject.Find("Room polish - cookie scramble")) { PolishRoom(); scene = EditorSceneManager.GetActiveScene(); }
         SliceSheet(Art+"/FoxWalkSheet.png",4,4,"FoxWalk",256,224,true);
-        SliceSheet(Art+"/IngredientSheet.png",3,2,"Ingredient",128,106,false);
+        SliceSheet(Art+"/OddIngredientSheet.png",3,2,"OddIngredient",128,106,false);
         AssetDatabase.Refresh(ImportAssetOptions.ForceSynchronousImport);
         var frames = new Sprite[16];
         for(int i=0;i<16;i++) frames[i]=Import(Art+$"/FoxWalk_{i:00}.png",220,new Vector2(.5f,0));
         var icons = new Sprite[6];
-        for(int i=0;i<6;i++) icons[i]=Import(Art+$"/Ingredient_{i:00}.png",128,new Vector2(.5f,.5f));
+        for(int i=0;i<6;i++) icons[i]=Import(Art+$"/OddIngredient_{i:00}.png",128,new Vector2(.5f,.5f));
         foreach (var old in Object.FindObjectsByType<BakeryGame>()) Object.DestroyImmediate(old.gameObject);
         foreach (var old in Object.FindObjectsByType<FoxMotor>()) Object.DestroyImmediate(old.gameObject);
         var player = new GameObject("Fox Player",typeof(Rigidbody2D),typeof(CircleCollider2D),typeof(SortingGroup),typeof(FoxMotor));
@@ -95,13 +95,13 @@ public static class BakeryGameSetup
         var motor=player.GetComponent<FoxMotor>(); motor.walkFrames=frames; motor.depth=player.GetComponent<SortingGroup>(); motor.depth.sortingOrder=943;
         var visual=new GameObject("Animated fox",typeof(SpriteRenderer));visual.transform.SetParent(player.transform,false);visual.transform.localPosition=new Vector3(0,-.035f,0);motor.visual=visual.GetComponent<SpriteRenderer>();motor.visual.sprite=frames[1];motor.visual.sortingOrder=1;
         var shadow=new GameObject("Fox grounding shadow",typeof(SpriteRenderer));shadow.transform.SetParent(player.transform,false);shadow.transform.localPosition=new Vector3(0,.10f,0);var shadowRenderer=shadow.GetComponent<SpriteRenderer>();shadowRenderer.sprite=AssetDatabase.LoadAssetAtPath<Sprite>(Art+"/SoftShadow.png");shadowRenderer.color=new Color(.25f,.10f,.15f,.32f);shadowRenderer.sortingOrder=0;shadow.transform.localScale=new Vector3(.53f/shadowRenderer.sprite.bounds.size.x,.20f/shadowRenderer.sprite.bounds.size.y,1);
-        var game=new GameObject("Cookie Scramble - 45 second round",typeof(BakeryGame)).GetComponent<BakeryGame>();game.fox=motor;motor.game=game;game.ingredientSprites=icons.Take(4).ToArray();game.cookieSprites=icons.Skip(4).ToArray();game.haloSprite=AssetDatabase.LoadAssetAtPath<Sprite>(Art+"/PickupHalo.png");game.dustSprite=game.haloSprite;
+        var game=new GameObject("Cookie Catastrophe - five impossible cookies",typeof(BakeryGame)).GetComponent<BakeryGame>();game.fox=motor;motor.game=game;game.ingredientSprites=icons.Take(4).ToArray();game.cookieSprites=icons.Skip(4).ToArray();game.haloSprite=AssetDatabase.LoadAssetAtPath<Sprite>(Art+"/PickupHalo.png");game.dustSprite=game.haloSprite;
         var camera=Camera.main;
         if(!camera.GetComponent<BakeryCamera>())camera.gameObject.AddComponent<BakeryCamera>();
         EditorSceneManager.MarkSceneDirty(scene);EditorSceneManager.SaveScene(scene,ScenePath);AssetDatabase.SaveAssets();
         File.WriteAllText(Path.Combine(Directory.GetParent(Application.dataPath).FullName,"COOKIE_SCRAMBLE_README.md"),
-            "# Fox & Flour: Cookie Scramble\n\nOpen Assets/Scenes/BakeryScene.unity and press Play.\n\n- Enter starts or retries a 45-second round.\n- WASD / arrows move the fox. Space dashes; the bottom meter shows the cooldown.\n- Touch flour, sugar, and one flavor to automatically make a cookie.\n- Match the requested chocolate/berry flavor for 100 points, plus a streak bonus. The other flavor makes a surprise cookie worth 60 points.\n- Escape pauses/resumes. M toggles sound.\n- Your personal best is saved locally.\n\nThe room is built from the original tile and prop pack. FoxWalkSheet is a generated animation derivative of the original fox. The sixteen directional frames are sliced and normalized by the editor setup. The six ingredient/cookie icons were generated to match the bakery. Audio cues are synthesized in BakeryGame.cs.\n\nScripts are in Assets/Scripts/Bakery. Room and game setup commands are under Tools > Bakery. Rebuilding the original reference layout removes gameplay, so use Install Playable Cookie Scramble afterward.\n");
-        Debug.Log("Cookie Scramble installed. Press Play, then Enter. The fox has 16 directional animation frames.");
+            "# Cookie Catastrophe\n\nOpen Assets/Scenes/BakeryScene.unity and press Play.\n\n- Enter starts or retries a batch of five cookies. There is no time limit. A stopwatch tracks active play and stops as soon as the final cookie is made; pauses stop the clock. The fastest completed batch is saved separately for each cookie goal.\n- WASD / arrows move the fox. Space dashes; the bottom meter shows the cooldown.\n- Touch a sock, soap, and either a bolt or pickle to automatically make a ridiculous cookie.\n- Match the requested Bubble-Bolt Crunch or Sock-Pickle Swirl for 100 points, plus a consecutive-order bonus. The other ingredient makes a happy accident worth 100 points. Every cookie advances the goal.\n- Escape pauses/resumes. M toggles sound.\n- The batch ends after the fifth cookie. Your personal best is saved locally for each cookie goal. Change Cookie Goal on the BakeryGame component to adjust batch length.\n\nThe room is built from the original tile and prop pack. FoxWalkSheet is a generated animation derivative of the original fox. The sixteen directional frames are sliced and normalized by the editor setup. The six OddIngredient icons and cookies were generated to match the absurd baking theme; original art is retained. Audio cues are synthesized in BakeryGame.cs.\n\nScripts are in Assets/Scripts/Bakery. Room and game setup commands are under Tools > Bakery. Rebuilding the original reference layout removes gameplay, so use Install Playable Cookie Catastrophe afterward.\n");
+        Debug.Log("Cookie Catastrophe installed. Press Play, then Enter. The fox has 16 directional animation frames.");
     }
 
     [MenuItem("Tools/Bakery/Capture Gameplay Preview")]

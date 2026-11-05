@@ -10,7 +10,7 @@ namespace FoxAndFlour
     {
         BakeryGame game;
         Font font;
-        Text timer, score, best, orderTitle, dashLabel, toast, muteLabel;
+        Text stopwatch, fastest, progress, score, best, orderTitle, dashLabel, toast, muteLabel;
         Text overlayTitle, overlaySubtitle, overlayRules, overlayBody, overlayFooter, startLabel;
         Image dashFill, toastBackground, hero;
         GameObject overlay, pauseButton;
@@ -27,7 +27,7 @@ namespace FoxAndFlour
         {
             game = controller;
             font = Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");
-            var canvasGo = new GameObject("Cookie Scramble UI", typeof(Canvas), typeof(CanvasScaler), typeof(GraphicRaycaster));
+            var canvasGo = new GameObject("Cookie Catastrophe UI", typeof(Canvas), typeof(CanvasScaler), typeof(GraphicRaycaster));
             canvasGo.layer = 5;
             var canvas = canvasGo.GetComponent<Canvas>(); canvas.renderMode = RenderMode.ScreenSpaceOverlay; canvas.sortingOrder = 100;
             var scaler = canvasGo.GetComponent<CanvasScaler>(); scaler.uiScaleMode = CanvasScaler.ScaleMode.ScaleWithScreenSize; scaler.referenceResolution = new Vector2(1920,1080); scaler.matchWidthOrHeight = .5f;
@@ -38,8 +38,9 @@ namespace FoxAndFlour
                 events.GetComponent<InputSystemUIInputModule>().AssignDefaultActions();
             }
             var header = Panel(root, "Top HUD", new Vector4(0,.872f,1,1), Plum, false);
-            Label(header.transform, "Game title", "FOX & FLOUR", new Vector4(.02f,.45f,.19f,.90f), 32, Cream, TextAnchor.MiddleLeft);
-            Label(header.transform, "Game subtitle", "COOKIE SCRAMBLE", new Vector4(.02f,.12f,.19f,.45f), 15, new Color(1,.72f,.78f), TextAnchor.MiddleLeft);
+            Label(header.transform, "Game title", "COOKIE CATASTROPHE", new Vector4(.02f,.66f,.20f,.98f), 20, Cream, TextAnchor.MiddleLeft);
+            stopwatch = Label(header.transform, "Stopwatch", "TIME  00:00.00", new Vector4(.02f,.22f,.20f,.68f), 29, Cream, TextAnchor.MiddleLeft);
+            fastest = Label(header.transform, "Fastest batch", "FASTEST  --:--.--", new Vector4(.02f,.02f,.20f,.25f), 13, new Color(1,.72f,.78f), TextAnchor.MiddleLeft);
             orderTitle = Label(header.transform, "Order heading", "NEXT COOKIE", new Vector4(.22f,.72f,.66f,.97f), 16, Cream, TextAnchor.MiddleLeft);
             for (int i = 0; i < 3; i++)
             {
@@ -49,8 +50,8 @@ namespace FoxAndFlour
                 ingredientIcons[i] = Picture(card.transform, "Icon", null, new Vector4(.04f,.12f,.30f,.88f));
                 ingredientLabels[i] = Label(card.transform, "Name and progress", "", new Vector4(.34f,.08f,.97f,.92f), 17, Cream, TextAnchor.MiddleLeft);
             }
-            Label(header.transform, "Timer caption", "SECONDS", new Vector4(.71f,.72f,.82f,.96f), 14, new Color(1,.72f,.78f), TextAnchor.MiddleCenter);
-            timer = Label(header.transform, "Seconds left", "45", new Vector4(.71f,.07f,.82f,.76f), 46, Cream, TextAnchor.MiddleCenter);
+            Label(header.transform, "Goal caption", "COOKIES", new Vector4(.71f,.72f,.82f,.96f), 14, new Color(1,.72f,.78f), TextAnchor.MiddleCenter);
+            progress = Label(header.transform, "Cookies made", "0 / 5", new Vector4(.71f,.07f,.82f,.76f), 46, Cream, TextAnchor.MiddleCenter);
             Label(header.transform, "Score caption", "SCORE", new Vector4(.85f,.72f,.98f,.96f), 14, new Color(1,.72f,.78f), TextAnchor.MiddleRight);
             score = Label(header.transform, "Current score", "0", new Vector4(.85f,.23f,.98f,.78f), 37, Cream, TextAnchor.MiddleRight);
             best = Label(header.transform, "Personal best", "", new Vector4(.85f,.02f,.98f,.27f), 13, Cream, TextAnchor.MiddleRight);
@@ -72,7 +73,7 @@ namespace FoxAndFlour
             overlay.GetComponent<Image>().raycastTarget = true;
             var panel = Panel(overlay.transform, "Bakery card", new Vector4(.5f,.5f,.5f,.5f), Cream);
             var rect = panel.GetComponent<RectTransform>(); rect.sizeDelta = new Vector2(790,610); rect.anchoredPosition = Vector2.zero;
-            overlayTitle = Label(panel.transform, "Title", "COOKIE SCRAMBLE", new Vector4(.06f,.82f,.94f,.96f), 41, Plum, TextAnchor.MiddleCenter);
+            overlayTitle = Label(panel.transform, "Title", "COOKIE CATASTROPHE", new Vector4(.06f,.82f,.94f,.96f), 41, Plum, TextAnchor.MiddleCenter);
             overlaySubtitle = Label(panel.transform, "Subtitle", "", new Vector4(.06f,.73f,.94f,.82f), 22, Rose, TextAnchor.MiddleCenter);
             hero = Picture(panel.transform, "Fox or cookie portrait", game.fox.walkFrames[1], new Vector4(.07f,.45f,.25f,.72f));
             overlayRules = Label(panel.transform, "Rules or score breakdown", "", new Vector4(.29f,.44f,.94f,.72f), 25, Plum, TextAnchor.MiddleLeft);
@@ -83,14 +84,16 @@ namespace FoxAndFlour
         }
         void Update()
         {
-            if (!game || !timer) return;
-            timer.text = Mathf.CeilToInt(game.TimeLeft).ToString("00");
-            timer.color = game.TimeLeft <= 10 && game.IsPlaying ? Color.Lerp(Cream, new Color(1,.37f,.48f), .5f + Mathf.Sin(Time.unscaledTime * 5) * .5f) : Cream;
+            if (!game || !progress) return;
+            stopwatch.text = "TIME  " + BakeryGame.FormatTime(game.ElapsedSeconds);
+            fastest.text = "FASTEST  " + (game.FastestSeconds > 0 ? BakeryGame.FormatTime(game.FastestSeconds) : "--:--.--");
+            progress.text = game.CookiesMade + " / " + game.CookieGoal;
+            progress.color = game.CookiesMade >= game.CookieGoal ? new Color(.55f,.85f,.72f) : Cream;
             score.text = game.Score.ToString();
             best.text = "BEST  " + game.Best;
-            orderTitle.text = "NEXT COOKIE: " + (game.RequestedFlavor == Ingredient.Chocolate ? "CHOCOLATE CHIP" : "BERRY") + (game.Streak > 1 ? "   |   STREAK " + game.Streak : "");
-            SetIngredient(0, Ingredient.Flour, game.HasFlour, false);
-            SetIngredient(1, Ingredient.Sugar, game.HasSugar, false);
+            orderTitle.text = "NEXT COOKIE: " + (game.RequestedFlavor == Ingredient.Bolt ? "BUBBLE-BOLT CRUNCH" : "SOCK-PICKLE SWIRL") + (game.Streak > 1 ? "   |   STREAK " + game.Streak : "");
+            SetIngredient(0, Ingredient.Sock, game.HasSock, false);
+            SetIngredient(1, Ingredient.Soap, game.HasSoap, false);
             SetIngredient(2, game.PickedFlavor ?? game.RequestedFlavor, game.PickedFlavor.HasValue, game.PickedFlavor.HasValue && game.PickedFlavor.Value != game.RequestedFlavor);
             dashFill.rectTransform.anchorMax = new Vector2(Mathf.Max(.01f, game.fox.DashCharge), 1);
             dashLabel.text = game.fox.DashCharge >= .99f ? "SPACE  Dash ready" : "Dash recharging...";
@@ -105,7 +108,7 @@ namespace FoxAndFlour
         void SetIngredient(int index, Ingredient ingredient, bool collected, bool surprise)
         {
             ingredientIcons[index].sprite = game.ingredientSprites[(int)ingredient];
-            string name = ingredient == Ingredient.Chocolate ? "CHOCOLATE" : ingredient == Ingredient.Berry ? "BERRIES" : ingredient.ToString().ToUpperInvariant();
+            string name = ingredient.ToString().ToUpperInvariant();
             ingredientLabels[index].text = name + (collected ? (surprise ? "\nA HAPPY TWIST" : "\nCOLLECTED") : "\nFIND IT");
             ingredientCards[index].color = collected ? (surprise ? new Color(.83f,.29f,.43f,.85f) : new Color(.18f,.52f,.44f,.9f)) : new Color(1,1,1,.1f);
         }
@@ -115,31 +118,31 @@ namespace FoxAndFlour
             overlay.SetActive(game.State != RoundState.Playing);
             if (game.State == RoundState.Ready)
             {
-                overlayTitle.text = "COOKIE SCRAMBLE";
-                overlaySubtitle.text = "45 seconds. One tiny bakery. A lot of cookies.";
+                overlayTitle.text = "COOKIE CATASTROPHE";
+                overlaySubtitle.text = "Make " + game.CookieGoal + " impossible cookies. Beat your best time!";
                 hero.sprite = game.fox.walkFrames[1];
-                overlayRules.text = "FLOUR + SUGAR + FLAVOR\nTouch ingredients to collect them.\nCookies bake automatically.";
-                overlayBody.text = "Follow the recipe for 100+ points.\nWrong flavor? A surprise cookie still earns 60!";
-                overlayFooter.text = "WASD / arrows to move   |   SPACE to dash   |   M to mute";
+                overlayRules.text = "SOCK + SOAP + BOLT / PICKLE\nTouch one of each to collect.\nYour strange cookie bakes itself!";
+                overlayBody.text = "Normal baking: failed. Customer satisfaction: somehow perfect!\nEvery cookie earns 100 points. Matching orders adds streak bonuses.";
+                overlayFooter.text = "No time limit. Stopwatch starts when you begin. Pauses stop the clock.";
                 startLabel.text = "LET'S BAKE  [ENTER]";
             }
             else if (game.State == RoundState.Paused)
             {
                 overlayTitle.text = "TAKE A BREATHER";
-                overlaySubtitle.text = "Your timer is paused.";
+                overlaySubtitle.text = "Stopwatch paused at " + BakeryGame.FormatTime(game.ElapsedSeconds);
                 hero.sprite = game.fox.walkFrames[1];
-                overlayRules.text = game.CookiesMade + " cookies so far\n" + game.Score + " points\n" + Mathf.CeilToInt(game.TimeLeft) + " seconds left";
-                overlayBody.text = "Find flour, sugar and a flavor.\nUse your dash to make the next shortcut.";
+                overlayRules.text = game.CookiesMade + " / " + game.CookieGoal + " cookies baked\n" + game.Score + " points\nNo rush. No time limit.";
+                overlayBody.text = "Find a sock, soap and either a bolt or a pickle.\nOdd ingredients. Somehow delighted customers.";
                 overlayFooter.text = "ESC resumes the round   |   M toggles sound";
                 startLabel.text = "BACK TO BAKING  [ESC]";
             }
             else if (game.State == RoundState.Results)
             {
-                overlayTitle.text = game.SurpriseCookies > 0 ? "FAILED SUCCESSFULLY!" : game.CookiesMade > 0 ? "SWEET SUCCESS!" : "ONE MORE TRY?";
-                overlaySubtitle.text = game.Score + " POINTS     |     PERSONAL BEST " + game.Best;
+                overlayTitle.text = "FAILED SUCCESSFULLY!";
+                overlaySubtitle.text = "TIME  " + BakeryGame.FormatTime(game.ElapsedSeconds) + "     |     FASTEST  " + BakeryGame.FormatTime(game.FastestSeconds);
                 hero.sprite = game.cookieSprites[game.SurpriseCookies > 0 ? 1 : 0];
-                overlayRules.text = game.CookiesMade + " cookies baked\n" + game.PerfectCookies + " perfect recipes\n" + game.SurpriseCookies + " happy accidents";
-                overlayBody.text = game.CookiesMade > 0 ? "A new ingredient layout is waiting.\nCan you beat that score?" : "Grab flour, sugar and either flavor to finish a cookie.\nA different flavor still counts!";
+                overlayRules.text = game.CookiesMade + " / " + game.CookieGoal + " cookies delivered\n" + game.PerfectCookies + " absurd orders matched\n" + game.SurpriseCookies + " happy accidents";
+                overlayBody.text = (game.IsNewTimeRecord ? "NEW FASTEST BATCH!  " : "") + game.Score + " points  |  Best score " + game.Best + "\nYou failed every rule of baking. The customers loved it!";
                 overlayFooter.text = "ENTER or R to retry instantly   |   M toggles sound";
                 startLabel.text = "BAKE AGAIN  [ENTER]";
             }
