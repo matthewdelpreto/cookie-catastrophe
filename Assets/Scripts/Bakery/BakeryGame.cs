@@ -281,7 +281,7 @@ namespace FoxAndFlour
             int points = 100 + Mathf.Clamp(Streak - 1, 0, 3) * 10;
             Score += points;
             // show cookie points and play sound effect
-            ShowToast("cookie made +" + points, 2.3f);
+            ShowToast("Cookie Made +" + points, 2.3f);
             PlaySound(BakerySound.PerfectCookie);
             SpawnDust(fox.transform.position + Vector3.up * .3f, 10);
             // show floating cookie above fox
