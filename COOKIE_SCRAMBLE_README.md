@@ -9,6 +9,7 @@ Developed by Human:
 - The UI design, controls, and user experience was designed by me
 - Code for basic mechanics (basic movement, updating game state, etc.) was written by me
 - Sound design, but not implementation, was done by me
+- I added code documentation through comments, as I wanted/needed to understand the code written by AI
 
 Developed with AI Assistance:
 - The code implemented to allow for many complex mechanics (dashing, collecting ingredients, UI) was written by AI due to my limited knowledge of C#. However, the design of those mechanics themselves was fully human.
