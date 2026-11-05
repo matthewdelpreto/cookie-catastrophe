@@ -5,7 +5,7 @@ Open Assets/Scenes/BakeryScene.unity and press Play.
 - Enter starts or retries a batch of five cookies. There is no time limit. A stopwatch tracks active play and stops as soon as the final cookie is made; pauses stop the clock. The fastest completed batch is saved separately for each cookie goal.
 - WASD / arrows move the fox. Space dashes; the bottom meter shows the cooldown.
 - Touch a sock, soap, and either a bolt or pickle to automatically make a ridiculous cookie.
-- Match the requested Bubble-Bolt Crunch or Sock-Pickle Swirl for 100 points, plus a consecutive-order bonus. The other ingredient makes a happy accident worth 100 points. Every cookie advances the goal.
+- Collect only the three ingredients shown at the top. Every cookie earns 100 points. Consecutive orders without touching a wrong ingredient earn 110, 120, then 130 points per cookie. A wrong ingredient stays on the floor, resets the streak, and removes the current cookie bonus; collect the correct ingredient to finish.
 - Escape pauses/resumes. M toggles sound.
 - The batch ends after the fifth cookie. Your personal best is saved locally for each cookie goal. Change Cookie Goal on the BakeryGame component to adjust batch length.
 

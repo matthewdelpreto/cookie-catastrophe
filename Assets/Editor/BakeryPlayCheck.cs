@@ -86,20 +86,21 @@ public static class BakeryPlayCheck
                     Check(game.HasSoap,"A physics trigger collects sugar.");Touch(game.RequestedFlavor);Next();break;
                 case 4:
                     if(elapsed<.14)return;
-                    Check(game.Score==100&&game.PerfectCookies==1,"Matching ingredients automatically creates a 100-point cookie.");Next();break;
+                    Check(game.Score==100&&game.CleanOrders==1,"Matching ingredients automatically creates a 100-point cookie.");Next();break;
                 case 5:
                     if(elapsed<.65)return;
                     Check(Object.FindObjectsByType<IngredientPickup>().Length==4,"Completing a cookie spawns a fresh batch.");
                     Touch(game.RequestedFlavor==Ingredient.Bolt?Ingredient.Pickle:Ingredient.Bolt);Next();break;
                 case 6:
                     if(elapsed<.14)return;
-                    Check(game.PickedFlavor.HasValue&&game.PickedFlavor.Value!=game.RequestedFlavor,"The alternate flavor is accepted as a happy accident.");Touch(Ingredient.Sock);Next();break;
+                    Check(!game.PickedFlavor.HasValue&&game.Streak==0,"A wrong ingredient is rejected and resets the streak.");Touch(Ingredient.Sock);Next();break;
                 case 7:
                     if(elapsed<.14)return;
                     Touch(Ingredient.Soap);Next();break;
                 case 8:
                     if(elapsed<.14)return;
-                    Check(game.Score==200&&game.SurpriseCookies==1&&game.Streak==0,"A surprise cookie adds 100 points and resets the perfect streak.");
+                    game.TryCollect(game.RequestedFlavor);
+                    Check(game.Score==200&&game.CookiesMade==2&&game.Streak==0,"Finishing after a wrong ingredient earns the base 100 points without a streak bonus.");
                     game.TogglePause();pausedPosition=game.fox.transform.position;SendKeys(Key.W);Next();break;
                 case 9:
                     SendKeys(Key.W);if(elapsed<.30)return;
