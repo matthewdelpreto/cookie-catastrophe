@@ -1,14 +1,18 @@
 # Cookie Catastrophe
 
 Open Assets/Scenes/BakeryScene.unity and press Play.
+Scripts are in Assets/Scripts/Bakery.
 
-- Enter starts or retries a batch of five cookies. There is no time limit. A stopwatch tracks active play and stops as soon as the final cookie is made; pauses stop the clock. The fastest completed batch is saved separately for each cookie goal.
-- WASD / arrows move the fox. Space dashes; the bottom meter shows the cooldown.
-- Touch a sock, soap, and either a bolt or pickle to automatically make a ridiculous cookie.
-- Collect only the three ingredients shown at the top. Every cookie earns 100 points. Consecutive orders without touching a wrong ingredient earn 110, 120, then 130 points per cookie. A wrong ingredient stays on the floor, resets the streak, and removes the current cookie bonus; collect the correct ingredient to finish.
-- Escape pauses/resumes. M toggles sound.
-- The batch ends after the fifth cookie. Your personal best is saved locally for each cookie goal. Change Cookie Goal on the BakeryGame component to adjust batch length.
+Developed by Human:
+- The entire game design and mechanics was done by me, including sprites, visual direction, movement, objectives, ingredients, and other mechanical aspects.
+- The map layout was created by me using a sprite pack (sited in GDD)
+- The UI design, controls, and user experience was designed by me
+- Code for basic mechanics (basic movement, updating game state, etc.) was written by me
+- Sound design, but not implementation, was done by me
 
-The room is built from the original tile and prop pack. FoxWalkSheet is a generated animation derivative of the original fox. The sixteen directional frames are sliced and normalized by the editor setup. The six OddIngredient icons and cookies were generated to match the absurd baking theme; original art is retained. Audio cues are synthesized in BakeryGame.cs.
+Developed with AI Assistance:
+- The code implemented to allow for many complex mechanics (dashing, collecting ingredients, UI) was written by AI due to my limited knowledge of C#. However, the design of those mechanics themselves was fully human.
+- Initial sprites for animated sprites were done by me. However, the animation was programmed by AI and the sprite designs for the various frames were created by AI using my original spritw
+- Sound was programmed by AI and then I implemented how I wanted the sound effects to sound using the implementation
+- Code was debugged by AI
 
-Scripts are in Assets/Scripts/Bakery. Room and game setup commands are under Tools > Bakery. Rebuilding the original reference layout removes gameplay, so use Install Playable Cookie Catastrophe afterward.
