@@ -13,7 +13,7 @@ Developed by Human:
 
 Developed with AI Assistance:
 - The code implemented to allow for many complex mechanics (dashing, collecting ingredients, UI) was written by AI due to my limited knowledge of C#. However, the design of those mechanics themselves was fully human.
-- Initial sprites for animated sprites were done by me. However, the animation was programmed by AI and the sprite designs for the various frames were created by AI using my original spritw
+- Initial sprites for animated sprites were done by me. However, the animation was programmed by AI and the sprite designs for the various frames were created by AI using my original sprite
 - Sound was programmed by AI and then I implemented how I wanted the sound effects to sound using the implementation
 - Code was debugged by AI
 
